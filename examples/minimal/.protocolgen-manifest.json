@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "files": {
+    "gen/client/v1/commands_gen.go": "09e3bb32faa0fbb8d312e8e42f9bc25caba3e86cf480ba23c7325bc835960f1f",
+    "gen/client/v1/game.pb.go": "f6d1fd0ef16d49b49ab3a035667ef1e8a8bf40e227e0af4ff0b9fd7ed64c2ab1",
+    "gen/client/v1/score.pb.go": "658eaaf4b6bc338a0d0d263da30d1626e1e65e7dd1fc244a613350100b317acd",
+    "internal/game/routes_gen.go": "9cd9cb778a7c9c4b84b8032fdd18b91e8453f83769c10584192291a6083f34a9",
+    "internal/game/score/register_gen.go": "e8532704e22d8002367ee5c73fa97b73466323774bca9b3a7bcdf080c6c77941"
+  }
+}

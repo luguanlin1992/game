@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "files": {
+    "gen/client/v1/assets.pb.go": "1338aa8ef6d01894ef242d9e3152aff7129c456aa6a4899c04dc16619f42081d",
+    "gen/client/v1/commands_gen.go": "056cee9bc8f0fa2aa191f135fa9b563693feca99c9248975f69ad3a0048ef9d0",
+    "gen/client/v1/counter.pb.go": "643d6bc4b74619a0b7fa4ab09502a4df0ead2f3d6a82adb434250a6ff056c7c6",
+    "gen/client/v1/game.pb.go": "0448a597721343118672f91814f2596700905534da27235e6db41f8c6ef27db9",
+    "gen/client/v1/gm.pb.go": "1e115734999e20e3195f284bf1ab2456612c180acb3a74af1c39700854ebdecf",
+    "gen/client/v1/notify.pb.go": "7b84b92c4d678dce22ff19e988789f5fbc039999f9664a9bdff3c8a74b94457a",
+    "gen/client/v1/ping.pb.go": "7da6734f229065c0b6673f4b1a87dcba7ce82755675a4572ccf60dcca9baf406",
+    "gen/client/v1/profile.pb.go": "4dd0f16a6c7e1f7516c9684831baafa644f40d159121df7b4779bc320271dd88",
+    "gen/client/v1/scene.pb.go": "8eb8defceeb7fdbb2e70fecee8d9b8452fe2ae060ce8fb14ffb5aa0cf73b799d",
+    "gen/client/v1/shop.pb.go": "e3a8a49a97549dd4f40f55e7fa75538e707c40ad67e08f03a05eadcd2722ff85",
+    "gen/client/v1/social.pb.go": "39ab34a3563a1eaf2147328b4d4ebc97b69d7b89c5a041940b2935c732d88884",
+    "internal/game/assets/register_gen.go": "e4700f1fd7a19f6490aa7cef8801b2a1ba9d897032fab86494f63b94087bf797",
+    "internal/game/counter/register_gen.go": "f9118a7a20e825b8e2180780e776a4d0379a14c5f31bcd83e1d09fc49bde6a2d",
+    "internal/game/gm/register_gen.go": "bf0bad3cc81eecab416aa9e649ce40757067e47a0b7a158876f137e8e8d9e368",
+    "internal/game/notify/register_gen.go": "5ae339d6118ebab0b77b13ea195c9392bd22ccdb27aa572e94f36e28ebec1e0c",
+    "internal/game/ping/register_gen.go": "037f054aef92f81e350aba3742e5082a795e6eb03ab7b0889541461e9fa63f6a",
+    "internal/game/profile/register_gen.go": "50147f4cd0efd33d9458e98afc73d36c23ed50220b9e5c37f634369f769df740",
+    "internal/game/routes_gen.go": "11cad3a0b9246c0751fe31bccaf75e23d44732bb5f029fc95fd677c87de036a0",
+    "internal/game/scene/register_gen.go": "731d8bcb244696eab283bcbc987ad320414c56f53d4843d6878f3e9061eaeb3a",
+    "internal/game/shop/register_gen.go": "703ca74c1ad67ccb165ab627259195be72cbb9cfcfc8cf6e4fc19cd87a36b2b2",
+    "internal/game/social/register_gen.go": "d4c2e89d06c0d57020537bd81973a00f74b0909f78406a52e26e7f1b71707352"
+  }
+}

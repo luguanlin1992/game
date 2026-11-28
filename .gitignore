@@ -1,0 +1,8 @@
+.DS_Store
+bin/
+.env
+.env_client
+*.pem
+*.key
+coverage.out
+/examples/demo/instances/*.env
